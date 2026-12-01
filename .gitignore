@@ -1,0 +1,5 @@
+﻿.venv/
+raw/
+clean/*.parquet
+__pycache__/
+.ipynb_checkpoints/

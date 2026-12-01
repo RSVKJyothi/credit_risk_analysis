@@ -1,0 +1,428 @@
+issue_year,term_months,grade,status_group,cohort_maturity,loan_count,total_funded
+2017,36,B,Fully Paid,Unseasoned,32534,374441925
+2017,36,E,Current,Unseasoned,4335,53974575
+2017,36,B,Current,Unseasoned,68173,823618525
+2017,36,D,Late,Unseasoned,1537,21973600
+2018,60,C,Current,Unseasoned,44721,973672700
+2018,36,D,Fully Paid,Unseasoned,3719,42242700
+2018,60,B,Late,Unseasoned,583,15072375
+2018,36,C,Defaulted,Unseasoned,1343,18498850
+2018,60,B,Defaulted,Unseasoned,342,8708800
+2016,60,C,Defaulted,Unseasoned,5989,116130550
+2015,36,E,Defaulted,Mature,3097,40786750
+2015,36,C,Current,Mature,33,491775
+2013,36,B,Fully Paid,Mature,36368,469043025
+2013,60,F,Late,Mature,2,22600
+2011,36,E,Defaulted,Mature,56,603400
+2010,60,G,Fully Paid,Mature,67,1200825
+2010,36,E,Defaulted,Mature,66,729400
+2014,60,A,Current,Unseasoned,246,4695775
+2014,60,G,Late,Unseasoned,14,282850
+2017,60,F,Current,Unseasoned,1849,37693350
+2017,36,E,Defaulted,Unseasoned,1944,28419600
+2018,60,E,Fully Paid,Unseasoned,996,19861425
+2018,60,E,Defaulted,Unseasoned,443,9152300
+2018,60,G,Late,Unseasoned,44,966000
+2016,36,E,Fully Paid,Unseasoned,4314,56113950
+2016,36,D,Current,Unseasoned,9679,121870025
+2016,36,E,Defaulted,Unseasoned,3238,44739625
+2016,60,B,Fully Paid,Unseasoned,6595,137042800
+2016,36,F,Current,Unseasoned,452,4735825
+2016,60,A,Defaulted,Unseasoned,228,4465100
+2015,60,B,Current,Unseasoned,10772,221293425
+2015,36,A,Late,Mature,19,296800
+2015,36,G,Defaulted,Mature,113,1183400
+2015,60,G,Late,Unseasoned,31,732500
+2018,36,G,Defaulted,Unseasoned,4,87500
+2013,60,D,Defaulted,Mature,1640,34751900
+2013,36,G,Fully Paid,Mature,11,256300
+2013,60,D,Current,Mature,4,95700
+2012,36,C,Fully Paid,Mature,8162,95013500
+2012,36,A,Fully Paid,Mature,9975,111418825
+2012,36,B,Defaulted,Mature,2112,22727950
+2012,60,C,Defaulted,Mature,445,8728075
+2011,60,A,Defaulted,Mature,15,162950
+2011,60,G,Defaulted,Mature,62,1221900
+2010,36,A,Fully Paid,Mature,2455,19808450
+2010,36,B,Defaulted,Mature,270,2506375
+2009,36,B,Fully Paid,Mature,1269,13782450
+2009,36,G,Defaulted,Mature,18,203450
+2007,36,D,Defaulted,Mature,31,236075
+2007,36,F,Defaulted,Mature,25,286750
+2014,60,E,Defaulted,Unseasoned,4568,93076175
+2014,36,F,Defaulted,Mature,584,5823675
+2014,36,G,Fully Paid,Mature,114,1592900
+2017,60,B,Defaulted,Unseasoned,982,22271800
+2017,60,E,Current,Unseasoned,5063,101806425
+2017,36,G,Late,Unseasoned,50,1075475
+2018,36,D,Current,Unseasoned,29856,352805350
+2018,60,A,Late,Unseasoned,58,1492700
+2018,60,F,Late,Unseasoned,208,4493550
+2016,60,B,Late,Unseasoned,299,6383325
+2015,36,B,Defaulted,Mature,10880,134504325
+2013,36,D,Defaulted,Mature,2958,32926825
+2013,60,C,Late,Mature,3,30000
+2013,60,G,Fully Paid,Mature,538,12094075
+2012,36,B,Fully Paid,Mature,14693,162230975
+2012,60,F,Defaulted,Mature,446,11113050
+2012,36,C,Defaulted,Mature,1740,19015075
+2012,60,G,Fully Paid,Mature,133,3595125
+2011,36,F,Fully Paid,Mature,41,559225
+2010,36,D,Defaulted,Mature,233,2173175
+2010,60,F,Defaulted,Mature,70,952450
+2008,36,D,Defaulted,Mature,111,1089975
+2007,36,C,Defaulted,Mature,34,294025
+2014,60,C,Fully Paid,Unseasoned,13260,259369400
+2017,36,C,Current,Unseasoned,49983,588209950
+2017,60,C,Fully Paid,Unseasoned,11556,235970075
+2017,36,E,Fully Paid,Unseasoned,3100,39834375
+2017,60,C,Defaulted,Unseasoned,4594,96378275
+2017,60,D,Fully Paid,Unseasoned,4620,93981675
+2017,36,A,Late,Unseasoned,807,12187725
+2018,36,B,Fully Paid,Unseasoned,8888,106017675
+2018,60,D,Fully Paid,Unseasoned,2487,51503700
+2018,60,A,Current,Unseasoned,11684,281153475
+2018,36,G,Late,Unseasoned,15,162450
+2016,36,C,Current,Unseasoned,28165,335203200
+2016,36,D,Defaulted,Unseasoned,9153,128334450
+2016,60,B,Current,Unseasoned,11141,236669375
+2016,60,E,Late,Unseasoned,537,11505925
+2016,60,A,Fully Paid,Unseasoned,1384,27651575
+2016,36,G,Fully Paid,Unseasoned,186,2460175
+2015,60,G,Fully Paid,Unseasoned,734,16463325
+2015,36,E,Current,Mature,8,112775
+2013,60,C,Fully Paid,Mature,10530,207338725
+2013,60,D,Late,Mature,3,55225
+2013,60,G,Current,Mature,1,11650
+2012,36,D,Defaulted,Mature,1076,14432875
+2011,60,C,Defaulted,Mature,381,5830850
+2011,60,F,Fully Paid,Mature,453,8941100
+2011,36,E,Fully Paid,Mature,216,3005925
+2007,36,F,Fully Paid,Mature,27,285575
+2014,36,E,Defaulted,Mature,1910,21723375
+2017,36,A,Current,Unseasoned,51117,720293700
+2017,60,D,Defaulted,Unseasoned,2772,56546175
+2017,60,G,Late,Unseasoned,177,4041650
+2018,36,B,Late,Unseasoned,1723,26035800
+2018,60,D,Late,Unseasoned,1249,26385825
+2018,36,F,Fully Paid,Unseasoned,31,251750
+2018,36,F,Late,Unseasoned,23,189625
+2016,36,A,Defaulted,Unseasoned,3208,43050550
+2016,60,A,Current,Unseasoned,2334,47756875
+2015,36,B,Fully Paid,Mature,80788,1013152750
+2015,36,F,Defaulted,Mature,576,6238000
+2015,60,A,Late,Unseasoned,23,448500
+2013,36,C,Fully Paid,Mature,20916,257564175
+2013,60,G,Defaulted,Mature,308,7059000
+2013,60,E,Late,Mature,1,22750
+2013,60,B,Late,Mature,1,17000
+2013,60,A,Defaulted,Mature,53,1052000
+2012,60,E,Defaulted,Mature,804,17945100
+2012,60,B,Defaulted,Mature,288,5709625
+2010,36,C,Defaulted,Mature,280,2465075
+2007,36,A,Defaulted,Mature,4,10100
+2007,36,B,Defaulted,Mature,16,145600
+2007,36,D,Fully Paid,Mature,68,521675
+2014,60,A,Defaulted,Unseasoned,44,849675
+2017,36,A,Fully Paid,Unseasoned,22749,286723850
+2017,60,B,Current,Unseasoned,18061,403945450
+2017,36,D,Fully Paid,Unseasoned,10586,136186675
+2017,60,B,Late,Unseasoned,501,12012500
+2018,36,G,Fully Paid,Unseasoned,11,98800
+2018,60,D,Defaulted,Unseasoned,877,18720950
+2016,60,G,Current,Unseasoned,464,9379125
+2016,60,F,Fully Paid,Unseasoned,2223,48532975
+2016,60,E,Current,Unseasoned,5012,103705875
+2016,60,B,Defaulted,Unseasoned,1694,34779250
+2016,60,G,Late,Unseasoned,45,976025
+2015,60,C,Defaulted,Unseasoned,8275,158652975
+2015,60,F,Fully Paid,Unseasoned,3176,70253575
+2013,60,D,Fully Paid,Mature,4417,95718425
+2013,60,F,Defaulted,Mature,1367,28823150
+2012,36,E,Fully Paid,Mature,621,12543075
+2012,60,B,Fully Paid,Mature,1414,28905975
+2010,60,E,Defaulted,Mature,173,1988725
+2010,60,A,Defaulted,Mature,22,166225
+2009,36,A,Fully Paid,Mature,1122,8095600
+2008,36,B,Defaulted,Mature,103,891125
+2014,60,D,Current,Unseasoned,3948,79519025
+2014,36,B,Defaulted,Mature,5733,70922700
+2014,60,A,Fully Paid,Unseasoned,481,9109250
+2014,60,G,Current,Unseasoned,158,3138375
+2017,60,C,Late,Unseasoned,1965,41789825
+2017,36,E,Late,Unseasoned,458,7080475
+2018,36,A,Fully Paid,Unseasoned,9669,128202475
+2018,36,D,Late,Unseasoned,1556,21281975
+2016,36,B,Defaulted,Unseasoned,12243,148673850
+2016,36,F,Fully Paid,Unseasoned,947,11777725
+2015,60,F,Defaulted,Unseasoned,3591,77115075
+2015,60,A,Current,Unseasoned,1467,28777200
+2015,60,B,Defaulted,Unseasoned,2958,59100825
+2015,36,B,Current,Mature,42,518575
+2013,36,E,Defaulted,Mature,753,8312650
+2013,60,A,Fully Paid,Mature,569,10941500
+2011,60,E,Defaulted,Mature,415,7309550
+2011,36,D,Defaulted,Mature,228,2071375
+2011,36,F,Defaulted,Mature,13,163400
+2010,36,G,Defaulted,Mature,12,205950
+2010,36,C,Fully Paid,Mature,1790,16424825
+2010,36,G,Fully Paid,Mature,22,419500
+2010,36,F,Defaulted,Mature,27,496425
+2010,60,A,Fully Paid,Mature,241,2038300
+2009,36,D,Fully Paid,Mature,670,7137850
+2008,36,G,Fully Paid,Mature,58,621950
+2007,36,G,Defaulted,Mature,17,179550
+2014,36,A,Defaulted,Mature,1902,26501175
+2014,36,D,Fully Paid,Mature,15962,182078825
+2014,60,D,Late,Unseasoned,230,4501525
+2017,60,A,Late,Unseasoned,26,631500
+2018,36,B,Current,Unseasoned,87484,1166498450
+2018,60,F,Fully Paid,Unseasoned,339,6850400
+2018,60,G,Defaulted,Unseasoned,42,906325
+2018,60,C,Defaulted,Unseasoned,785,17958100
+2016,60,G,Defaulted,Unseasoned,888,19276050
+2016,60,C,Fully Paid,Unseasoned,13623,269431900
+2016,36,G,Defaulted,Unseasoned,254,3127100
+2015,36,C,Late,Mature,61,893050
+2015,60,D,Defaulted,Unseasoned,8549,164789825
+2015,60,A,Fully Paid,Unseasoned,1536,29730075
+2015,36,D,Late,Mature,32,453625
+2015,36,A,Defaulted,Mature,3795,52739000
+2015,60,D,Late,Unseasoned,569,11327125
+2013,36,F,Fully Paid,Mature,445,3936125
+2012,60,C,Fully Paid,Mature,1528,30599600
+2012,60,F,Fully Paid,Mature,766,19559375
+2012,36,A,Defaulted,Mature,778,8126575
+2011,36,G,Fully Paid,Mature,6,91650
+2010,60,E,Fully Paid,Mature,453,5286025
+2009,36,E,Defaulted,Mature,67,812550
+2008,36,B,Fully Paid,Mature,491,4122400
+2008,36,A,Defaulted,Mature,19,138075
+2008,36,C,Defaulted,Mature,122,1112825
+2007,36,E,Fully Paid,Mature,69,505050
+2014,60,E,Current,Unseasoned,1949,39878725
+2014,60,C,Defaulted,Unseasoned,4595,85465150
+2014,60,F,Defaulted,Unseasoned,1657,33529350
+2017,60,E,Fully Paid,Unseasoned,2683,55822825
+2017,36,B,Defaulted,Unseasoned,5803,71099700
+2017,60,F,Defaulted,Unseasoned,1230,25876375
+2017,60,A,Defaulted,Unseasoned,45,1037250
+2018,36,C,Current,Unseasoned,66227,825664325
+2018,36,E,Fully Paid,Unseasoned,874,8878275
+2018,60,B,Fully Paid,Unseasoned,2525,58187225
+2018,60,C,Late,Unseasoned,1340,31308625
+2018,36,D,Defaulted,Unseasoned,1097,14152475
+2016,60,E,Fully Paid,Unseasoned,5507,118004550
+2016,36,G,Late,Unseasoned,12,130075
+2016,36,G,Current,Unseasoned,78,738700
+2015,36,C,Defaulted,Mature,15023,179928625
+2015,36,A,Fully Paid,Mature,66304,961704750
+2015,36,D,Defaulted,Mature,8564,108049575
+2015,60,G,Defaulted,Unseasoned,907,19487000
+2015,36,F,Late,Mature,3,29075
+2015,36,G,Current,Mature,3,44825
+2013,36,E,Fully Paid,Mature,2478,23952425
+2012,60,D,Defaulted,Mature,643,12520900
+2008,36,F,Defaulted,Mature,38,486450
+2014,60,F,Fully Paid,Unseasoned,2022,41581775
+2014,60,B,Current,Unseasoned,2171,43957725
+2014,60,G,Defaulted,Unseasoned,659,13536025
+2014,36,F,Fully Paid,Mature,1396,11836000
+2014,60,B,Late,Unseasoned,54,1087275
+2014,60,C,Late,Unseasoned,165,3088950
+2017,36,B,Late,Unseasoned,2433,31730775
+2017,36,G,Defaulted,Unseasoned,244,4550425
+2018,60,B,Current,Unseasoned,38760,893813450
+2018,36,A,Current,Unseasoned,112049,1690095300
+2018,60,E,Current,Unseasoned,7801,153990875
+2018,36,B,Defaulted,Unseasoned,1060,15231625
+2018,60,G,Fully Paid,Unseasoned,62,1341900
+2016,36,E,Current,Unseasoned,2134,25144275
+2016,60,C,Late,Unseasoned,954,18805000
+2016,36,D,Fully Paid,Unseasoned,17056,231581150
+2016,60,F,Current,Unseasoned,1727,36085800
+2016,60,G,Fully Paid,Unseasoned,624,13653550
+2016,36,D,Late,Unseasoned,819,11930975
+2016,60,A,Late,Unseasoned,39,804900
+2015,60,C,Current,Unseasoned,15791,314888650
+2015,60,D,Current,Unseasoned,9029,180643450
+2015,36,D,Fully Paid,Mature,24121,293998100
+2015,36,B,Late,Mature,73,913050
+2015,36,E,Late,Mature,9,148000
+2013,60,F,Fully Paid,Mature,2416,49987775
+2012,60,E,Fully Paid,Mature,1586,36218625
+2012,60,A,Defaulted,Mature,11,154600
+2011,60,B,Defaulted,Mature,293,4392525
+2010,60,B,Fully Paid,Mature,721,8405425
+2010,60,D,Fully Paid,Mature,472,5215025
+2009,36,G,Fully Paid,Mature,37,452700
+2007,36,C,Fully Paid,Mature,107,852725
+2007,36,G,Fully Paid,Mature,18,160100
+2014,60,D,Defaulted,Unseasoned,6151,120511350
+2014,60,E,Fully Paid,Unseasoned,6383,133514550
+2017,36,C,Fully Paid,Unseasoned,26705,307629400
+2017,36,A,Defaulted,Unseasoned,1627,22131925
+2017,60,G,Current,Unseasoned,964,21041975
+2018,36,F,Current,Unseasoned,245,1812600
+2018,36,C,Fully Paid,Unseasoned,6913,80276925
+2016,60,D,Fully Paid,Unseasoned,7605,156157650
+2016,60,D,Late,Unseasoned,680,13693225
+2015,60,B,Late,Unseasoned,294,5833700
+2013,36,B,Defaulted,Mature,3945,50126275
+2013,36,D,Fully Paid,Mature,11547,120093025
+2013,60,B,Defaulted,Mature,543,11021325
+2012,36,D,Fully Paid,Mature,4012,56032525
+2012,36,E,Defaulted,Mature,174,3480975
+2011,36,C,Fully Paid,Mature,1861,17032575
+2011,36,C,Defaulted,Mature,342,2817500
+2011,60,D,Fully Paid,Mature,1118,16968400
+2011,60,F,Defaulted,Mature,215,4383500
+2011,36,G,Defaulted,Mature,4,78200
+2010,60,C,Fully Paid,Mature,520,6330275
+2010,60,D,Defaulted,Mature,160,1564975
+2010,60,G,Defaulted,Mature,32,499475
+2009,36,B,Defaulted,Mature,176,1897425
+2009,36,D,Defaulted,Mature,147,1556975
+2014,36,B,Fully Paid,Mature,47727,605516275
+2014,36,D,Defaulted,Mature,4548,54443725
+2014,60,C,Current,Unseasoned,4503,87394700
+2017,60,A,Current,Unseasoned,1949,43679050
+2017,60,C,Current,Unseasoned,38604,807960750
+2017,36,D,Defaulted,Unseasoned,5116,72860800
+2017,36,C,Defaulted,Unseasoned,8801,108635875
+2017,60,D,Late,Unseasoned,1104,22955725
+2017,36,F,Fully Paid,Unseasoned,566,7486050
+2017,36,G,Current,Unseasoned,225,3663675
+2017,36,F,Late,Unseasoned,63,988675
+2018,60,C,Fully Paid,Unseasoned,3324,73258175
+2016,36,C,Fully Paid,Unseasoned,46306,583161900
+2016,36,E,Late,Unseasoned,246,3522175
+2016,36,B,Late,Unseasoned,1629,20696700
+2016,60,D,Defaulted,Unseasoned,5175,103685975
+2016,36,F,Defaulted,Unseasoned,915,12109725
+2016,36,F,Late,Unseasoned,50,652175
+2015,60,B,Fully Paid,Unseasoned,11799,240781300
+2015,60,E,Defaulted,Unseasoned,8769,176378450
+2015,60,E,Fully Paid,Unseasoned,10041,211157400
+2015,60,G,Current,Unseasoned,247,5163525
+2018,60,F,Defaulted,Unseasoned,162,3303375
+2018,36,F,Defaulted,Unseasoned,13,189250
+2013,60,C,Defaulted,Mature,2904,56770175
+2013,36,G,Defaulted,Mature,4,130000
+2012,60,G,Defaulted,Mature,104,2649900
+2012,60,A,Fully Paid,Mature,137,1739150
+2012,36,F,Defaulted,Mature,19,419225
+2012,36,G,Defaulted,Mature,4,79525
+2011,36,B,Defaulted,Mature,499,4222875
+2011,36,D,Fully Paid,Mature,1033,11253050
+2010,36,A,Defaulted,Mature,112,841600
+2008,36,D,Fully Paid,Mature,308,2508475
+2007,36,A,Fully Paid,Mature,74,381100
+2014,60,D,Fully Paid,Unseasoned,12153,248453025
+2014,36,C,Defaulted,Mature,7573,90564925
+2014,36,A,Fully Paid,Mature,33431,482194950
+2014,60,G,Fully Paid,Unseasoned,675,13809050
+2017,60,E,Defaulted,Unseasoned,2031,42115500
+2017,60,B,Fully Paid,Unseasoned,4640,100541775
+2017,60,G,Defaulted,Unseasoned,785,16879625
+2017,36,C,Late,Unseasoned,2936,38349700
+2018,60,A,Fully Paid,Unseasoned,402,9685825
+2018,36,G,Current,Unseasoned,88,801350
+2018,60,E,Late,Unseasoned,539,10844225
+2018,36,E,Defaulted,Unseasoned,264,2946575
+2016,36,B,Current,Unseasoned,38851,462995625
+2016,36,A,Fully Paid,Unseasoned,39602,551966025
+2016,60,E,Defaulted,Unseasoned,4819,101166350
+2016,60,F,Defaulted,Unseasoned,2804,60445050
+2015,60,F,Current,Unseasoned,1531,32268675
+2013,60,E,Defaulted,Mature,1829,40096750
+2013,60,C,Current,Mature,4,92275
+2012,36,G,Fully Paid,Mature,20,516550
+2011,36,A,Fully Paid,Mature,5222,47076550
+2011,60,B,Fully Paid,Mature,1550,24191750
+2011,60,A,Fully Paid,Mature,160,1501875
+2011,60,E,Fully Paid,Mature,1052,19007175
+2010,60,C,Defaulted,Mature,139,1425400
+2010,36,B,Fully Paid,Mature,2535,25857275
+2010,36,F,Fully Paid,Mature,64,999700
+2009,36,C,Defaulted,Mature,206,2085675
+2009,36,E,Fully Paid,Mature,241,2809075
+2008,36,C,Fully Paid,Mature,458,3710075
+2007,36,E,Defaulted,Mature,31,276725
+2014,60,B,Fully Paid,Unseasoned,5183,101671750
+2014,60,B,Defaulted,Unseasoned,1067,21136650
+2014,60,F,Late,Unseasoned,46,910225
+2017,60,D,Current,Unseasoned,13578,273405850
+2017,60,F,Late,Unseasoned,295,6161325
+2017,60,E,Late,Unseasoned,553,11597950
+2017,60,A,Fully Paid,Unseasoned,476,10230000
+2018,36,A,Late,Unseasoned,796,13390650
+2016,36,A,Late,Unseasoned,477,6738850
+2015,36,C,Fully Paid,Mature,62340,740050100
+2015,60,C,Fully Paid,Unseasoned,18279,367682975
+2015,36,E,Fully Paid,Mature,6336,80444950
+2015,60,C,Late,Unseasoned,765,15243675
+2015,60,A,Defaulted,Unseasoned,178,3462025
+2015,60,E,Late,Unseasoned,455,9714025
+2018,60,A,Defaulted,Unseasoned,34,969800
+2013,36,A,Fully Paid,Mature,16279,246990550
+2013,36,C,Defaulted,Mature,3777,45294450
+2013,60,G,Late,Mature,2,31500
+2011,60,D,Defaulted,Mature,417,6392800
+2011,60,C,Fully Paid,Mature,1358,21663675
+2011,60,G,Fully Paid,Mature,131,2864500
+2010,36,E,Fully Paid,Mature,270,3217900
+2010,60,B,Defaulted,Mature,161,1795500
+2009,36,C,Fully Paid,Mature,1142,11057250
+2009,36,F,Defaulted,Mature,28,439250
+2008,36,E,Fully Paid,Mature,210,1862450
+2014,36,E,Fully Paid,Mature,5156,54261425
+2017,36,F,Defaulted,Unseasoned,415,6330100
+2017,36,G,Fully Paid,Unseasoned,249,4305925
+2018,60,D,Current,Unseasoned,28205,571140075
+2018,36,E,Current,Unseasoned,7639,79655050
+2018,36,A,Defaulted,Unseasoned,485,7474350
+2018,60,G,Current,Unseasoned,405,8882225
+2016,36,A,Current,Unseasoned,23575,331142950
+2016,60,D,Current,Unseasoned,9011,182523500
+2016,60,F,Late,Unseasoned,216,4922175
+2015,36,F,Fully Paid,Mature,784,7962050
+2015,36,A,Current,Mature,14,287000
+2015,36,G,Fully Paid,Mature,132,1192550
+2012,60,D,Fully Paid,Mature,1592,30832325
+2012,36,F,Fully Paid,Mature,84,1633550
+2010,36,D,Fully Paid,Mature,1020,11378875
+2009,36,A,Defaulted,Mature,81,604950
+2008,36,A,Fully Paid,Mature,299,1761725
+2008,36,F,Fully Paid,Mature,73,680000
+2007,36,B,Fully Paid,Mature,82,656500
+2014,60,E,Late,Unseasoned,155,3051800
+2014,60,A,Late,Unseasoned,4,61950
+2017,36,D,Current,Unseasoned,17333,213976325
+2017,60,G,Fully Paid,Unseasoned,763,16750100
+2017,36,F,Current,Unseasoned,530,6779475
+2017,60,F,Fully Paid,Unseasoned,1294,27293025
+2018,36,E,Late,Unseasoned,402,4834100
+2018,36,C,Late,Unseasoned,2197,31541025
+2018,60,F,Current,Unseasoned,2154,43321475
+2016,36,B,Fully Paid,Unseasoned,62060,755510225
+2016,36,C,Defaulted,Unseasoned,16071,208171975
+2016,60,C,Current,Unseasoned,19295,386624700
+2016,36,C,Late,Unseasoned,1775,24002575
+2015,60,D,Fully Paid,Unseasoned,11767,239555525
+2015,60,E,Current,Unseasoned,6233,126842500
+2015,60,F,Late,Unseasoned,156,3359775
+2015,36,D,Current,Mature,23,337625
+2013,60,E,Fully Paid,Mature,3998,88945300
+2013,60,B,Fully Paid,Mature,3259,65690900
+2013,36,A,Defaulted,Mature,778,11796450
+2013,36,F,Defaulted,Mature,163,1667575
+2011,36,B,Fully Paid,Mature,4223,40847725
+2011,36,A,Defaulted,Mature,357,2707650
+2010,60,F,Fully Paid,Mature,150,1958025
+2009,36,F,Fully Paid,Mature,77,879550
+2008,36,E,Defaulted,Mature,75,647075
+2008,36,G,Defaulted,Mature,28,342425
+2014,36,C,Fully Paid,Mature,36469,437659625
+2014,60,F,Current,Unseasoned,518,10617350
+2014,36,G,Defaulted,Mature,65,921175
